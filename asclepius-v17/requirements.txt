@@ -1,0 +1,7 @@
+streamlit
+groq
+fpdf
+pandas
+streamlit
+pandas
+reportlab

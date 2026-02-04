@@ -1,0 +1,36 @@
+Date,Time,Doctor,Patient Name,Age,Diagnosis,Full_Prescription,Doctors_Notes,BP,Pulse,Weight,Temp
+2026-02-04,13:51,Vats,Rahul,12,See Rx,"Diagnosis: Migraine
+Rx:
+- Naxdom: 1 tablet, twice a day for 3 days","The patient is presenting with symptoms of migraine, for which the prescribed treatment is intended to alleviate headache and associated symptoms.",--,--,--,--
+2026-02-04,13:47,Vats,Rohan,31,See Rx,"Diagnosis: Migraine
+Rx:
+- Naproxen: 250mg twice daily for 3 days","The patient is experiencing migraine symptoms, and the treatment plan includes the administration of Naproxen to alleviate the symptoms. The patient's vital signs are within normal limits, with a blood pressure of 120/80 mmHg, a pulse of 80 beats per minute, a weight of 80 kilograms, and a temperature of 98 degrees Fahrenheit.",120/80,80,80,98
+2026-02-04,13:43,Vats,Sumayan,31,See Rx,"Diagnosis: Migraine
+Rx:
+- Naxdom: 1 tablet, twice a day for 3 days",The patient is experiencing symptoms of migraine and has been prescribed Naxdom to alleviate the condition.,--,--,--,--
+2026-02-04,13:41,Vats,Rahul,12,See Rx,"Diagnosis: Migraine
+Rx:
+- Naxdom: 1 tablet, twice a day for 3 days","The patient is experiencing migraine symptoms, for which Naxdom has been prescribed to alleviate the condition.",--,--,--,--
+2026-02-04,13:15,Dr Vats,Rohit,31,See Rx,"Diagnosis: Gastroenteritis
+Rx:
+- Entrogermina: 1 dose, twice a day for 3 days
+- Pantoprazole: 1 dose, twice a day for 4 days","The patient presents with abdominal pain, and the treatment plan includes antibiotics and proton pump inhibitors to manage the symptoms of gastroenteritis.",--,--,--,--
+2026-02-04,13:14,Dr Vats,Rahul,12,See Rx,"Diagnosis: Abdominal Pain
+Rx:
+- Introgermina: 2 vials, 3 times a day for 3 days
+- Pantoprazole: 2 tablets, 4 times a day for 4 days","The patient presents with abdominal pain, and the treatment plan includes administering Introgermina and Pantoprazole to alleviate symptoms. The patient's condition will be monitored, and further evaluation may be necessary to determine the underlying cause of the abdominal pain.",--,--,--,--
+2026-02-04,13:10,Vats,Rahul,12,See Rx,"Diagnosis: Abdominal Pain
+Rx:
+- Entrogermina: 2 vials, 3 times a day for 3 days
+- Pantoprazole: 2 tablets, 4 times a day for 4 days","The patient is experiencing abdominal pain, and has been prescribed Entrogermina and Pantoprazole to alleviate symptoms. Entrogermina is likely being used to address potential gastrointestinal issues, while Pantoprazole is a proton pump inhibitor that reduces stomach acid production. The patient should take the medications as directed to help manage abdominal pain.",--,--,--,--
+2026-02-04,13:01,Vats,Rahul,--,See Rx,"Diagnosis: Common Cold
+Rx:
+- Crocin: 1 tablet, twice daily for 3 days","The patient presents with symptoms of a common cold, for which the physician has prescribed Crocin to be taken twice daily for a duration of 3 days.",--,--,--,--
+2026-02-04,12:47,Dr Shilpi Srivastava,Mohit,31,See Rx,"Diagnosis: Hypertension
+Rx:
+- Telmisartan: 2 tablets, 1 time a day for 3 days","The patient is experiencing high blood pressure, with a current reading of 140/100 mmHg, and has been advised to take Telmisartan to manage the condition.",140/100,--,--,--
+2026-02-04,12:31,Dr Shilpi Srivastava,Rahul,20,See Rx,"Diagnosis: Migraine
+Rx: Nexdom 2 times a day for 3 days",Rest in a dark room,--,--,--,--
+2026-02-04,13:54,Vats,Rahul,12,See Rx,"Diagnosis: Migraine
+Rx:
+- Naxdom:  as directed  twice daily for 4 days",The patient is experiencing symptoms of migraine and has been prescribed Naxdom to be taken twice daily for a period of 4 days.,--,--,--,--
